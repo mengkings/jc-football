@@ -1,24 +1,24 @@
 {
  "n": 526,
- "correct": 275,
- "ll": 0.9924,
- "band": 229,
- "s3": 175,
- "s5": 260,
- "brier": 0.5913,
+ "correct": 273,
+ "ll": 0.9886,
+ "band": 223,
+ "s3": 166,
+ "s5": 254,
+ "brier": 0.5891,
  "model_correct": {
   "poisson": 269,
   "elo": 273,
-  "xg": 262
+  "xg": 256
  },
  "market_ll": 508.05557296522056,
  "market_n": 526,
  "market_correct": 285,
- "blend_ll": 510.05534142958516,
+ "blend_ll": 509.3819148138788,
  "blend_correct": 286,
  "model_ll": {
   "poisson": 0.9985,
   "elo": 1.0118,
-  "xg": 1.0176
+  "xg": 1.0073
  }
 }
